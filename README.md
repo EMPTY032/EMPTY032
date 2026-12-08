@@ -1,23 +1,30 @@
-### 👋 Привет! Меня зовут Амир
-#### 💻 Frontend-разработчик  
+Привет! Я Амир Гаджиев 👋
+Fullstack Developer | React · TypeScript · Node.js
 
-🚀 **Технологии и инструменты:**
+Разрабатываю веб-приложения: от пользовательских интерфейсов до REST API и работы с базами данных. Окончил расширенную программу Яндекс Практикума «Фулстек-разработчик» (1016 академических часов, 2025–2026).
 
-[![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white)]()
-[![HTML5](https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white)]()
-[![CSS3](https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white)]()
-[![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black)]()
-[![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white)]()
-[![Vite](https://img.shields.io/badge/-Vite-646CFF?logo=vite&logoColor=white)]()
-[![Webpack](https://img.shields.io/badge/-Webpack-8DD6F9?logo=webpack&logoColor=black)]()  
-[![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black)]()
+В командном проекте SkillSwap руководил учебной командой из 10 разработчиков, распределял задачи в GitHub Projects, проводил Code Review и участвовал в разработке интерфейсов.
+Технологии
+Направление	Стек
+Frontend	React, TypeScript, JavaScript, Redux Toolkit, React Router, HTML, CSS, SCSS
+Backend	Node.js, Express.js, NestJS, REST API, JWT
+Databases	PostgreSQL, MongoDB, TypeORM, Mongoose
+Tools	Git, GitHub, Vite, Webpack, Storybook, Postman, Docker (основы)
+Testing	Jest, Cypress, Vitest, Playwright
+Дополнительно	Python, FastAPI (учебная практика)
 
-📌 **В поиске работы**
 
-🔨 **некоторые проекты:**  
-- [Место](https://empty032.github.io/mesto-project-ff/)/[Репозиторий](https://github.com/EMPTY032/mesto-project-ff) – Сайт позволяющий разместить вам фото кого либо места
-- [Закрывающий тег](https://empty032.github.io/zakrivayuschiy-teg-f/)/[Репозиторий](https://github.com/empty032/zakrivayuschiy-teg-f) – Одностраничный сайт, рассказывающий о моей учебе на Практикуме
+Избранные проекты
+Проект	Описание
+SkillSwap	Платформа обмена навыками. Командная разработка, React, TypeScript, Redux Toolkit.
+Film React Nest	API бронирования билетов: NestJS, PostgreSQL, TypeORM.
+Stellar Burgers	SPA для заказа еды: конструктор, авторизация, Redux, тестирование.
+WebLarek	Клиентская часть интернет-магазина, TypeScript и MVP.
+WebLarek Express	Серверная часть магазина на Express и MongoDB.
+Bad Server	Учебный проект по безопасности веб-приложений.
 
-📫 **Как связаться:**  
-[![Telegram](https://img.shields.io/badge/-Telegram-26A5E4?logo=telegram&logoColor=white)](https://t.me/@empty01234)  
-[![Email](https://img.shields.io/badge/-Email-D14836?logo=gmail&logoColor=white)](komiksmr66@mail.ru)  
+
+Сейчас
+Развиваю собственные проекты и открыт к предложениям по frontend-, backend- и fullstack-разработке.
+Контакты
+Telegram — @empty01234
