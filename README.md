@@ -60,7 +60,7 @@
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| **SkillSwap** | Платформа обмена навыками. Team Lead учебной команды из 10 человек. | React, TS, Redux |
+| [**SkillSwap**](https://github.com/EMPTY032/SkillSwap_43_2) | Платформа обмена навыками. Team Lead учебной команды из 10 человек. | React, TS, Redux |
 | [**Film React Nest**](https://github.com/EMPTY032/film-react-nest) | Сервис бронирования билетов в кинотеатр. | NestJS, PostgreSQL, TypeORM |
 | [**Kittygram**](https://github.com/EMPTY032/kittygram_final) | Социальная сеть для владельцев домашних животных. | Django, Docker, CI/CD |
 | [**Stellar Burgers**](https://github.com/EMPTY032/stellar-burgers) | SPA с конструктором бургеров и оформлением заказов. | React, Redux, TypeScript |
