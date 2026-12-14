@@ -66,7 +66,7 @@
 | [**Stellar Burgers**](https://github.com/EMPTY032/stellar-burgers) | SPA с конструктором бургеров и оформлением заказов. | React, Redux, TypeScript |
 | [**WebLarek**](https://github.com/EMPTY032/weblarek) | Интернет-магазин с архитектурой MVP. | TypeScript, SCSS |
 | [**WebLarek Express**](https://github.com/EMPTY032/web-larek-express) | REST API интернет-магазина. | Express, MongoDB |
-| **Async YaCut** | Сервис сокращения ссылок. | Python, Flask, SQLAlchemy |
+| [**Async YaCut**](https://github.com/EMPTY032/async-yacut) | Сервис сокращения ссылок. | Python, Flask, SQLAlchemy |
 | [**Bad Server**](https://github.com/EMPTY032/bad-server) | Безопасность серверных приложений. | Node.js, JWT |
 
 ## 📊 GitHub Stats
