@@ -62,7 +62,7 @@
 | :--- | :--- | :--- |
 | **SkillSwap** | Платформа обмена навыками. Team Lead учебной команды из 10 человек. | React, TS, Redux |
 | [**Film React Nest**](https://github.com/EMPTY032/film-react-nest) | Сервис бронирования билетов в кинотеатр. | NestJS, PostgreSQL, TypeORM |
-| **Kittygram** | Социальная сеть для владельцев домашних животных. | Django, Docker, CI/CD |
+| [**Kittygram**](https://github.com/EMPTY032/kittygram_final) | Социальная сеть для владельцев домашних животных. | Django, Docker, CI/CD |
 | [**Stellar Burgers**](https://github.com/EMPTY032/stellar-burgers) | SPA с конструктором бургеров и оформлением заказов. | React, Redux, TypeScript |
 | [**WebLarek**](https://github.com/EMPTY032/weblarek) | Интернет-магазин с архитектурой MVP. | TypeScript, SCSS |
 | [**WebLarek Express**](https://github.com/EMPTY032/web-larek-express) | REST API интернет-магазина. | Express, MongoDB |
